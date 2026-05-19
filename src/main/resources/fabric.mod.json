@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "punishclick",
+  "version": "1.21.11-keybinds-visible-darkblue-1.3.9",
+  "name": "PunishClick",
+  "description": "Punishment GUI with dark-blue buttons, OBS recording indicator and visible Minecraft controls keybinds.",
+  "authors": [
+    "OpenAI"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.punishclick.PunishClickClient"
+    ]
+  },
+  "mixins": [
+    "punishclick.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
